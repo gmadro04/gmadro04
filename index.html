@@ -47,9 +47,9 @@
             Read more about my research here.
             </p>
 
-            <h2 id="projects" align="center">Researches</h2>
+            <h2 id="projects" align="center">Projects</h2>
             <h1>Empirical evaluation of scalability, flexibility and robustness of typical collective behaviors for robot swarms.</h1>
-            <h3 align="center">Bachelor thesis</h3>
+            <h3 align="center">Research - Bachelor thesis</h3>
             <!--p align="center">On going</!--p-->
             <p>
                 <p align="center"><img id="tesis" src="images/tesis_diagram1.png" alt=""></p>
@@ -73,6 +73,18 @@
                 We show how automated tools can facilitate the evaluation of swarm robotics properties.
                 <a href="ares.html">More information and supplementary material here.</a >
             </p>
+
+                    <!-- Resources Section -->
+            <section id="resources" class="my-5">
+                <h2>Resources</h2>
+                <p>Access to papers, useful links and other related materials.</p>
+                <button id="toggle-publications" class="btn btn-primary my-3">Publications</button>
+                <ul id="publications-list" style="display: none;">
+                    <li><a href="https://www.researchgate.net/publication/383087503_Evaluacion_empirica_de_la_escalabilidad_flexibilidad_y_robustez_de_comportamientos_colectivos_tipicos_para_enjambres_de_robots" target="_blank">Manuscrit bachelor thesis</a></li>
+                    <li><a href="https://dgarzonramos.com/docs/MadAchGar2024sbr.pdf" target="_blank">Conference paper SBR-2024</a></li>
+                    <!--li><a href="papers/paper3.pdf" target="_blank">Título del Paper 3</a></li-->
+                </ul>
+            </section>
         </div>
         <div id="footer">
             <h1>Find me</h1>
@@ -89,16 +101,30 @@
             <a id="mail" href="#" onclick="openMailClient()">
                 <img src="logo/gmail.png" alt="">
             </a>
+            <p>&copy; Gabriel M. Madroñero P.</p>
         </div>
     </div>
     <!-- Script para manejar el clic en el icono de Gmail -->
     <script>
         function openMailClient() {
-            var confirmation = confirm("Do you want to send an email to gmadro0405@gmail.com?");
+            var confirmation = confirm("Do you want to send an email to gabrielpachajoa@udenar.edu.co?");
             if (confirmation) {
-                window.location.href = "mailto:gmadro0405@gmailcom";
+                window.location.href = "mailto:gabrielpachajoa@udenar.edu.co";
             }
         }
     </script>
+    <script>
+        document.getElementById('toggle-publications').addEventListener('click', function () {
+            const publicationsList = document.getElementById('publications-list');
+            if (publicationsList.style.display === 'none') {
+                publicationsList.style.display = 'block';
+                this.textContent = 'Hide publications';
+            } else {
+                publicationsList.style.display = 'none';
+                this.textContent = 'Show publications';
+            }
+        });
+    </script>
+    
 </body>
 </html>
