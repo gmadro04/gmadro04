@@ -4,128 +4,173 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Introducing</title>
-    <link rel="stylesheet" href="css/stilo.css">
+    <title>Gabriel M. Madroñero P. | Portfolio</title>
+    <!-- Se recomienda incluir FontAwesome para los íconos (opcional pero recomendado) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Importar la hoja de estilo externa */
+        @import url('css/NewStyle.css');
+    </style>
 </head>
 <body>
-    <div id="container">
-        <header>
-            <nav>
-                <ul>
-                    <li><a href="https://gmadro04.github.io/gmadro04/">Home</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <!--<li><a href="repositories.html">Repositories</a></li>-->
-                    <li><a href="#post">About</a></li>
-                </ul>
-            </nav>
-        </header>
-        <div id="cabecera">
-            <img id="logo" src="images/robot2.png" align="right">
-            <h1 id="name">Gabriel Mauricio Madroñero Pachajoa</h1>
-            <p id="tagline" >Electronics Engineering</p>
-        </div>
-        <div id="cabecera1">
-            <img id="gabo1" src="images/gabo1.JPG" alt="">
-            <!-- <img id="gabo" src="images/gabo.JPG" alt=""> -->
-        </div>
-        <div id="post">
-            <h2>Introducing myself</h2>
-            <p>
-            <!--I’m a electronics engineering from <a href="https://electronica.udenar.edu.co/">University of Nariño</a>, Colombia. Currently, I participate in research activities on swarm robotics
-            that are developed in collaboration with <a href="https://code.ulb.ac.be/lab/IRIDIA">IRIDIA</a>, Université Libre de Bruxelles, Belgium. With focus on collective behaviors and data analysis using ARGoS3 and Python.
-            In the past, I also participated in projects related to signal processing and robot programming and simulation with ROS and Gazebo, i was undergraduate research assistant in the Servicio
-            Geológico Colombiano (SGC) - Observatorio
-            vulcanológico y sismológico de Pasto.-->
 
+    <div id="app-container">
+        
+        <!-- SIDEBAR IZQUIERDO: Navegación -->
+        <nav class="sidebar-left">
+            <h2 style="margin-bottom: 2rem; font-size: 1.2rem; color: white;">G. Madroñero P.</h2>
+            <ul>
+                <li><a href="#" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#research"><i class="fas fa-microscope"></i> Research & Projects</a></li>
+                <li><a href="#publications"><i class="fas fa-book"></i> Publications</a></li>
+            </ul>
+        </nav>
 
-            Electronic Engineer from <a href="https://electronica.udenar.edu.co/">University of Nariño</a>, Colombia. 
-            I have collaborated with international research groups, such as <a href="https://code.ulb.ac.be/lab/IRIDIA">IRIDIA</a> at the Université Libre de Bruxelles, Belgium, on projects related to robot swarms. 
-            I also have experience in IoT system implementation and data network infrastructure management. Skilled in electronic system design, instrumentation, programming in various languages (Python, C++, among others), and advanced data simulation and analysis tools management. Committed to innovation, problem-solving, and continuous learning,
-            I am focused on interdisciplinary projects seeking to create technology solutions with impact.
-            <br>
-            My research focuses mainly on study behavior-based design methods and design of control software for swarm robots. 
-            Read more about my research here.
-            </p>
+        <!-- CONTENIDO CENTRAL -->
+        <main>
+            <!-- Tecnologías clave -->
+            <div class="header-tech">
+                <span>ROS 2</span> | <span>Python</span> | <span>C++</span> | <span>Computer Vision</span> | <span>AWS IoT</span>
+            </div>
 
-            <h2 id="projects" align="center">Projects</h2>
-            <h1>Empirical evaluation of scalability, flexibility and robustness of typical collective behaviors for robot swarms.</h1>
-            <h3 align="center">Research - Bachelor thesis</h3>
-            <!--p align="center">On going</!--p-->
-            <p>
-                <p align="center"><img id="tesis" src="images/tesis_diagram1.png" alt=""></p>
-                <p align="center"><img id="tesis" src="images/Set-up-experimental.png" alt=""></p>
-                <br>
-                <!--The swarm robotics literature has a significant gap in terms of research work that compares collective behaviors under
-                the same experimental design.
-                The objective of this work is to create a repository of collective behaviors and to develop an experimental protocol,
-                both aimed at facilitating the study of robot swarm properties.
-                These tools hold significant value as they promote standardization within this field of study. <br>
-                -->
-                <!-- Un comment this line if you work on windows -->
-                <!--a href="C:\Users\gaboe\OneDrive\Documentos\Web_page\swarm_generator.html">More information and supplementary material here.</a -->
-                <!-- If you work on Linux (Ubuntu) uncomment this line to work-->
-                Robot swarms are large self-organizing groups of robots that coordinate to collectively perform missions that escape their individual capabilities. 
-                In a robot swarm, the individuals operate using local perception and communication, without relying on a leader or external infrastructure for coordination.
-                These characteristics help robot swarms achieve desirable properties, such as scalability, flexibility, and robustness.
-                In this paper, we use recently proposed experimental protocols to evaluate these properties in various typical collective behaviors for robot swarms.
-                We focus on demonstrating that the joint application of defined protocols can help streamline and automate evaluation and reporting processes in swarm robotics research.
-                In our experiments, instances of robot control software for typical collective behaviors are systematically simulated and evaluated across different environmental configurations and swarm sizes.
-                We show how automated tools can facilitate the evaluation of swarm robotics properties.
-                <a href="ares.html">More information and supplementary material here.</a >
-            </p>
-
-                    <!-- Resources Section -->
-            <section id="resources" class="my-5">
-                <h2>Resources</h2>
-                <p>Access to papers, useful links and other related materials.</p>
-                <button id="toggle-publications" class="btn btn-primary my-3">Publications</button>
-                <ul id="publications-list" style="display: none;">
-                    <li><a href="https://www.researchgate.net/publication/383087503_Evaluacion_empirica_de_la_escalabilidad_flexibilidad_y_robustez_de_comportamientos_colectivos_tipicos_para_enjambres_de_robots" target="_blank">Manuscrit bachelor thesis</a></li>
-                    <!-- <li><a href="https://dgarzonramos.com/docs/MadAchGar2024sbr.pdf" target="_blank">Conference paper SBR-2024</a></li> -->
-                    <!--li><a href="papers/paper3.pdf" target="_blank">Título del Paper 3</a></li-->
-                    <li><a href="https://ieeexplore.ieee.org/abstract/document/10837963" target="_blank">Conference paper SBR-2024</a></li>
-                </ul>
+            <!-- Introducción -->
+            <section class="profile-section">
+                <div class="profile-pic">
+                    <img src="images/gabo1.JPG" alt="Gabriel M. Madroñero P.">
+                </div>
+                <div class="profile-info">
+                    <h1>Gabriel Mauricio Madroñero P.</h1>
+                    <h2>Electronic Engineer | Master's Student in Computer Science (ESPOL)</h2>
+                    
+                    <div class="about-card">
+                        <p>
+                            <strong>About Me:</strong> I am an Electronic Engineer with a background in robotics, multi-robot systems, and telecommunications. Currently pursuing my Master's Degree at ESPOL and working as a Research Technician for CEDIA on the SOLE-R project.
+                        </p>
+                        <p>
+                            My research focuses on decentralized collective behavior and bio-inspired control algorithms. Currently, my work is based in the physical laboratory in Guayaquil, where I am preparing our robots for upcoming real-world experiments.
+                        </p>
+                        <div style="margin-top: 1rem;">
+                            <a href="Docs/CV_GM_ENG.pdf" target="_blank" style="display: inline-block; padding: 0.5rem 1rem; background: var(--accent-color); color: white; border-radius: 4px; font-weight: bold;"><i class="fas fa-file-pdf"></i> Download CV</a>
+                        </div>
+                    </div>
+                </div>
             </section>
-        </div>
-        <div id="footer">
-            <h1>Find me</h1>
-            <!-- <br> -->
-            <a id="github" href="https://github.com/GMadro04">
-                <img src="logo/github.png" alt="">
-            </a>
-            <a id="link" href="https://www.linkedin.com/in/gabriel-mauricio-madro%C3%B1ero-pachajoa-355171221/">
-                <img src="logo/link.png" alt="">
-            </a>
-            <a id="x" href="https://twitter.com/GabrielMadroer2">
-                <img src="logo/x.png" alt="">
-            </a>
-            <a id="mail" href="#" onclick="openMailClient()">
-                <img src="logo/gmail.png" alt="">
-            </a>
-            <p>&copy; Gabriel M. Madroñero P.</p>
-        </div>
+
+            <!-- Research & Projects -->
+            <h2 class="section-title" id="research"><i class="fas fa-project-diagram"></i> Research & Projects</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3><i class="fas fa-robot"></i> SOLE-R Project (CEDIA)</h3>
+                    <p>Research on the transition from biological social learning to social learning in robot swarms. Implementation of distributed algorithms and collective behaviors.</p><br>
+                    <a href="https://dgarzonramos.com/supp/MadTorTut2026robot.html" target="_blank" style="color: var(--primary-color); font-weight: bold;">View the project <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                
+                <div class="card">
+                    <h3><i class="fas fa-car-side"></i> Real-World Data Acquisition</h3>
+                    <p>Conducted field data collection in Guayaquil using a vehicle equipped with LiDAR, radar, and vision cameras, fully managed and synchronized via ROS2 for advanced perception pipelines.</p>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-network-wired"></i> Collective Behaviors Evaluation</h3>
+                    <p>Bachelor thesis focused on creating experimental protocols to empirically evaluate the scalability, flexibility, and robustness of typical collective behaviors in robot swarms.</p>
+                    <a href="index1.html" target="_blank" style="color: var(--primary-color); font-weight: bold;">About the project <i class="fas fa-external-link-alt"></i></a>
+                    <a href="ares.html" target="_blank" style="color: var(--primary-color); font-weight: bold;">View the framework development <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-wind"></i> ML for Structural Health</h3>
+                    <p>Development of classical machine learning and computer vision pipelines, utilizing Histogram of Oriented Gradients (HOG) and SVM classifiers for damage assessment on wind turbine blades.</p>
+                </div>
+            </div>
+
+            <!-- Publications -->
+            <h2 class="section-title" id="publications"><i class="fas fa-file-alt"></i> Publications</h2>
+            <div class="card" style="margin-bottom: 2rem;">
+                <ul style="list-style: none;">
+                    <li style="margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+                        <strong>Automating the Evaluation of the Scalability, Flexibility, and Robustness of Collective Behaviors for Robot Swarms.</strong><br>
+                        <em>IEEE Brazilian Symposium on Robotics (SBR 2024).</em> <br>
+                        <a href="https://ieeexplore.ieee.org/abstract/document/10837963" target="_blank">View paper <i class="fas fa-external-link-alt"></i></a>
+                    </li>
+                    <li style="margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+                        <strong>Surface Damage Assessment of Wind Turbine Blades Using Histogram of Oriented Gradients Features.</strong><br>
+                        <em>12th European Workshop on Structural Health Monitoring (EWSHM 2026), Toulouse, France.</em> <br>
+                        <a href="https://doi.org/10.58286/33728" target="_blank">View conference paper <i class="fas fa-external-link-alt"></i></a>
+                    </li>
+                    <li>
+                        <strong>The Limits of Technological Disruption: AI Imaginaries for Parkinson's Care...</strong><br>
+                        <em>ACM SIGCAS/SIGCHI Conference on Computing and Sustainable Societies (COMPASS 2026), NY, USA.</em> <br>
+                        <a href="https://dl.acm.org/doi/10.1145/3811242.3827548" target="_blank">View paper <i class="fas fa-external-link-alt"></i></a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Latest News -->
+            <h2 class="section-title"><i class="fas fa-newspaper"></i> Latest News & Updates</h2>
+            <ul class="news-list">
+                <li>
+                    <span class="news-date">Jul 2026</span>
+                    <p>Traveled to Toulouse, France, to present my latest structural health monitoring research at the <strong>12th EWSHM</strong> and participated in a technical tour of the LAAS CNRS laboratory.</p>
+                </li>
+                <li>
+                    <span class="news-date">Jul 2026</span>
+                    <p>Honored to be awarded the <strong>Fondo Divulga 2026</strong> grant by CEDIA, supporting international research dissemination.</p>
+                </li>
+                <li>
+                    <span class="news-date">Jan 2025</span>
+                    <p>Started my role as a Research Technician for CEDIA working on the <strong>SOLE-R</strong> project.</p>
+                </li>
+            </ul>
+
+        </main>
+
+        <!-- SIDEBAR DERECHO: Skills y Contacto -->
+        <aside class="sidebar-right">
+            
+            <h3 style="margin-bottom: 1.5rem; color: var(--primary-color);"><i class="fas fa-tools"></i> Skills</h3>
+            
+            <div class="skills-group">
+                <h4>Robotics & Simulation</h4>
+                <div class="skill-tags">
+                    <span class="skill-tag">ROS 2</span>
+                    <span class="skill-tag">Gazebo</span>
+                    <span class="skill-tag">ARGoS3</span>
+                    <span class="skill-tag">CoppeliaSim</span>
+                </div>
+            </div>
+
+            <div class="skills-group">
+                <h4>Programming</h4>
+                <div class="skill-tags">
+                    <span class="skill-tag">Python (Advanced)</span>
+                    <span class="skill-tag">C++</span>
+                    <span class="skill-tag">MATLAB</span>
+                    <span class="skill-tag">JavaScript</span>
+                </div>
+            </div>
+
+            <div class="skills-group">
+                <h4>Hardware & IoT</h4>
+                <div class="skill-tags">
+                    <span class="skill-tag">IoT</span>
+                    <span class="skill-tag">Telecommunications</span>
+                    <span class="skill-tag">ESP32 / Arduino</span>
+                    <span class="skill-tag">Raspberry Pi</span>
+                    <span class="skill-tag">PCB Design</span>
+                </div>
+            </div>
+
+            <h3 style="margin: 2rem 0 1.5rem 0; color: var(--primary-color);"><i class="fas fa-address-card"></i> Contact</h3>
+            <div class="contact-links">
+                <a href="mailto:gabmadro@espol.edu.ec"><i class="fas fa-envelope"></i> gabmadro@espol.edu.ec</a>
+                <a href="https://www.linkedin.com/in/gmadro04/" target="_blank"><i class="fab fa-linkedin"></i> in/gmadro04</a>
+                <a href="https://github.com/gmadro04" target="_blank"><i class="fab fa-github"></i> github.com/gmadro04</a>
+                <!-- <a href="#"><i class="fas fa-map-marker-alt"></i> Guayaquil, Ecuador</a> -->
+            </div>
+
+        </aside>
+
     </div>
-    <!-- Script para manejar el clic en el icono de Gmail -->
-    <script>
-        function openMailClient() {
-            var confirmation = confirm("Do you want to send an email to gabrielpachajoa@udenar.edu.co?");
-            if (confirmation) {
-                window.location.href = "mailto:gabrielpachajoa@udenar.edu.co";
-            }
-        }
-    </script>
-    <script>
-        document.getElementById('toggle-publications').addEventListener('click', function () {
-            const publicationsList = document.getElementById('publications-list');
-            if (publicationsList.style.display === 'none') {
-                publicationsList.style.display = 'block';
-                this.textContent = 'Hide publications';
-            } else {
-                publicationsList.style.display = 'none';
-                this.textContent = 'Show publications';
-            }
-        });
-    </script>
-    
 </body>
 </html>
