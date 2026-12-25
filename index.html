@@ -1,176 +1,379 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gabriel M. Madroñero P. | Portfolio</title>
-    <!-- Se recomienda incluir FontAwesome para los íconos (opcional pero recomendado) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <style>
-        /* Importar la hoja de estilo externa */
-        @import url('css/NewStyle.css');
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel M. Madroñero | Swarm Robotics &amp; Multi-Robot Systems</title>
+  <meta name="description" content="Gabriel M. Madroñero Pachajoa, Electronic Engineer and M.Sc. student in Computer Science at ESPOL. Research in swarm robotics, multi-robot systems, ROS 2 and applied machine learning.">
+  <meta name="author" content="Gabriel M. Madroñero Pachajoa">
+  <link rel="canonical" href="https://gmadro04.github.io/gmadro04/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Gabriel M. Madroñero | Swarm Robotics &amp; Multi-Robot Systems">
+  <meta property="og:description" content="Research in swarm robotics, multi-robot systems and applied machine learning.">
+  <meta property="og:url" content="https://gmadro04.github.io/gmadro04/">
+  <meta property="og:image" content="https://gmadro04.github.io/gmadro04/images/web/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <div id="app-container">
-        
-        <!-- SIDEBAR IZQUIERDO: Navegación -->
-        <nav class="sidebar-left">
-            <h2 style="margin-bottom: 2rem; font-size: 1.2rem; color: white;">G. Madroñero P.</h2>
-            <ul>
-                <li><a href="#" class="active"><i class="fas fa-home"></i> Home</a></li>
-                <li><a href="#research"><i class="fas fa-microscope"></i> Research & Projects</a></li>
-                <li><a href="#publications"><i class="fas fa-book"></i> Publications</a></li>
-            </ul>
-        </nav>
-
-        <!-- CONTENIDO CENTRAL -->
-        <main>
-            <!-- Tecnologías clave -->
-            <div class="header-tech">
-                <span>ROS 2</span> | <span>Python</span> | <span>C++</span> | <span>Computer Vision</span> | <span>AWS IoT</span>
-            </div>
-
-            <!-- Introducción -->
-            <section class="profile-section">
-                <div class="profile-pic">
-                    <img src="images/lske.jpeg" alt="Gabriel M. Madroñero P.">
-                </div>
-                <div class="profile-info">
-                    <h1>Gabriel Mauricio Madroñero P.</h1>
-                    <h2>Electronic Engineer | Master's Student in Computer Science (ESPOL)</h2>
-                    
-                    <div class="about-card">
-                        <p>
-                            <strong>About Me:</strong> I am an Electronic Engineer with a background in robotics, multi-robot systems, and telecommunications. Currently I am MsC student on computer science at ESPOL and working as a research technician.
-                        </p>
-                        <p>
-                            My research focuses on decentralized collective behavior and bio-inspired control algorithms. Currently, my work is based in the physical laboratory in Guayaquil, where I am preparing our robots for upcoming real-world experiments.
-                        </p>
-                        <div style="margin-top: 1rem;">
-                            <a href="Docs/CV_GM_ENG.pdf" target="_blank" style="display: inline-block; padding: 0.5rem 1rem; background: var(--accent-color); color: white; border-radius: 4px; font-weight: bold;"><i class="fas fa-file-pdf"></i> Download CV</a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Research & Projects -->
-            <h2 class="section-title" id="research"><i class="fas fa-project-diagram"></i> Research & Projects</h2>
-            <div class="grid-2">
-                <div class="card">
-                    <h3><i class="fas fa-robot"></i> SOLE-R Project (CEDIA)</h3>
-                    <p>Research on the transition from biological social learning to social learning in robot swarms. Implementation of distributed algorithms and collective behaviors.</p><br>
-                    <a href="https://dgarzonramos.com/supp/MadTorTut2026robot.html" target="_blank" style="color: var(--primary-color); font-weight: bold;">View the research <i class="fas fa-external-link-alt"></i></a>
-                </div>
-                
-                <div class="card">
-                    <h3><i class="fas fa-car-side"></i> Real-World Data Acquisition</h3>
-                    <p>Conducted field data collection in Guayaquil using a vehicle equipped with LiDAR, radar, and vision cameras, fully managed and synchronized via ROS2 for advanced perception pipelines.</p>
-                </div>
-
-                <div class="card">
-                    <h3><i class="fas fa-network-wired"></i> Collective Behaviors Evaluation</h3>
-                    <p>Bachelor thesis focused on creating experimental protocols to empirically evaluate the scalability, flexibility, and robustness of typical collective behaviors in robot swarms.</p>
-                    <!-- <a href="index1.html" target="_blank" style="color: var(--primary-color); font-weight: bold;">About the project <i class="fas fa-external-link-alt"></i></a> -->
-                    <a href="ares.html" target="_blank" style="color: var(--primary-color); font-weight: bold;">About the research <i class="fas fa-external-link-alt"></i></a>
-                </div>
-
-                <div class="card">
-                    <h3><i class="fas fa-wind"></i> ML for Structural Health</h3>
-                    <p>Development of classical machine learning and computer vision pipelines, utilizing Histogram of Oriented Gradients (HOG) and SVM classifiers for damage assessment on wind turbine blades.</p>
-                </div>
-            </div>
-
-            <!-- Publications -->
-            <h2 class="section-title" id="publications"><i class="fas fa-file-alt"></i> Publications</h2>
-            <div class="card" style="margin-bottom: 2rem;">
-                <ul style="list-style: none;">
-                    <li style="margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <strong>Automating the Evaluation of the Scalability, Flexibility, and Robustness of Collective Behaviors for Robot Swarms.</strong><br>
-                        <em>IEEE Brazilian Symposium on Robotics (SBR 2024).</em> <br>
-                        <a href="https://ieeexplore.ieee.org/abstract/document/10837963" target="_blank">View paper <i class="fas fa-external-link-alt"></i></a>
-                    </li>
-                    <li style="margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <strong>Surface Damage Assessment of Wind Turbine Blades Using Histogram of Oriented Gradients Features.</strong><br>
-                        <em>12th European Workshop on Structural Health Monitoring (EWSHM 2026), Toulouse, France.</em> <br>
-                        <a href="https://doi.org/10.58286/33728" target="_blank">View conference paper <i class="fas fa-external-link-alt"></i></a>
-                    </li>
-                    <li>
-                        <strong>The Limits of Technological Disruption: AI Imaginaries for Parkinson's Care...</strong><br>
-                        <em>ACM SIGCAS/SIGCHI Conference on Computing and Sustainable Societies (COMPASS 2026), NY, USA.</em> <br>
-                        <a href="https://dl.acm.org/doi/10.1145/3811242.3827548" target="_blank">View paper <i class="fas fa-external-link-alt"></i></a>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Latest News -->
-            <h2 class="section-title"><i class="fas fa-newspaper"></i> Latest News & Updates</h2>
-            <ul class="news-list">
-                <li>
-                    <span class="news-date">Jul 2026</span>
-                    <p>Traveled to Toulouse, France, to present my latest structural health monitoring research at the <strong>12th EWSHM</strong> and participated in a technical tour of the LAAS CNRS laboratory.</p>
-                </li>
-                <li>
-                    <span class="news-date">Jul 2026</span>
-                    <p>Honored to be awarded the <strong>Fondo Divulga 2026</strong> grant by CEDIA, supporting international research dissemination.</p>
-                </li>
-                <li>
-                    <span class="news-date">Jan 2025</span>
-                    <p>Started my role as a Research Technician for CEDIA working on the <strong>SOLE-R</strong> project.</p>
-                </li>
-            </ul>
-
-        </main>
-
-        <!-- SIDEBAR DERECHO: Skills y Contacto -->
-        <aside class="sidebar-right">
-            
-            <h3 style="margin-bottom: 1.5rem; color: var(--primary-color);"><i class="fas fa-tools"></i> Skills</h3>
-            
-            <div class="skills-group">
-                <h4>Robotics & Simulation</h4>
-                <div class="skill-tags">
-                    <span class="skill-tag">ROS 2</span>
-                    <span class="skill-tag">Gazebo</span>
-                    <span class="skill-tag">ARGoS3</span>
-                    <span class="skill-tag">CoppeliaSim</span>
-                </div>
-            </div>
-
-            <div class="skills-group">
-                <h4>Programming</h4>
-                <div class="skill-tags">
-                    <span class="skill-tag">Python (Advanced)</span>
-                    <span class="skill-tag">C++</span>
-                    <span class="skill-tag">MATLAB</span>
-                    <span class="skill-tag">JavaScript</span>
-                </div>
-            </div>
-
-            <div class="skills-group">
-                <h4>Hardware & IoT</h4>
-                <div class="skill-tags">
-                    <span class="skill-tag">IoT</span>
-                    <span class="skill-tag">Telecommunications</span>
-                    <span class="skill-tag">ESP32 / Arduino</span>
-                    <span class="skill-tag">Raspberry Pi</span>
-                    <span class="skill-tag">PCB Design</span>
-                </div>
-            </div>
-
-            <h3 style="margin: 2rem 0 1.5rem 0; color: var(--primary-color);"><i class="fas fa-address-card"></i> Contact</h3>
-            <div class="contact-links">
-                <a href="mailto:gabmadro@espol.edu.ec"><i class="fas fa-envelope"></i> gabmadro@espol.edu.ec</a>
-                <a href="https://www.linkedin.com/in/gmadro04/" target="_blank"><i class="fab fa-linkedin"></i> in/gmadro04</a>
-                <a href="https://github.com/gmadro04" target="_blank"><i class="fab fa-github"></i> github.com/gmadro04</a>
-                <!-- <a href="#"><i class="fas fa-map-marker-alt"></i> Guayaquil, Ecuador</a> -->
-            </div>
-
-        </aside>
-
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">Gabriel M. Madroñero</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#talks">Talks &amp; awards</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="nav-cv" href="Docs/CV_GM_ENG.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+        </ul>
+      </nav>
     </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero ------------------------------------------------------------>
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas id="swarm" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <h1 id="hero-title">Gabriel M. Madroñero</h1>
+        <p class="lead">I build and study robot swarms: groups of simple robots that solve tasks together through local rules, with no central controller.</p>
+        <p class="role">Electronic Engineer and M.Sc. student in Computer Science at ESPOL, Guayaquil, Ecuador.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:gabmadro@espol.edu.ec"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me</a>
+          <a class="btn btn-ghost" href="Docs/CV_GM_ENG.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Download CV</a>
+          <a class="btn btn-ghost btn-icon" href="https://github.com/gmadro04" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+          <a class="btn btn-ghost btn-icon" href="https://www.linkedin.com/in/gmadro04/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <p class="hero-hint">Move your cursor here: the swarm aggregates on the dark area, as in the aggregation mission of my thesis.</p>
+    </section>
+
+    <div class="affiliations">
+      <div class="wrap">
+        <span><strong>ESPOL</strong>, Ecuador</span>
+        <span><strong>CEDIA</strong>, Ecuador</span>
+        <span><strong>Universidad de Nariño</strong>, Colombia</span>
+        <span><strong>IRIDIA</strong>, Université libre de Bruxelles</span>
+      </div>
+    </div>
+
+    <!-- About ----------------------------------------------------------->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="about-title">About</h2></div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I am an Electronic Engineer from Universidad de Nariño (Colombia) working at the intersection of swarm robotics, distributed systems and the Internet of Things. My research asks how simple, local rules produce reliable collective behavior, and how to measure it: how well a swarm scales, adapts and tolerates failures.</p>
+            <p>I have worked on both sides of that question. I built ARES, a tool that automates the evaluation of collective behaviors in simulation, and I have prepared physical robot swarms for real-world experiments. I am now pursuing an M.Sc. in Computer Science at ESPOL, where I also apply machine learning and computer vision beyond robotics, from wind-turbine inspection to healthcare.</p>
+          </div>
+          <figure class="about-photo">
+            <img src="images/web/portrait.jpg" alt="Portrait of Gabriel M. Madroñero" width="800" height="960" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="facts">
+          <div>
+            <h3>Research interests</h3>
+            <ul>
+              <li>Swarm robotics and collective behavior</li>
+              <li>Social learning in multi-robot systems</li>
+              <li>Decentralized and bio-inspired control</li>
+              <li>Robot perception with ROS 2</li>
+              <li>Machine learning for structural health monitoring</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Skills</h3>
+            <dl class="skills">
+              <dt>Programming</dt><dd>Python (advanced), C++, MATLAB, Lua, JavaScript</dd>
+              <dt>Robotics</dt><dd>ROS / ROS 2, Gazebo, ARGoS3, CoppeliaSim, computer vision</dd>
+              <dt>Embedded and IoT</dt><dd>AWS IoT, ESP8266 / ESP32, Arduino, Raspberry Pi, PCB design</dd>
+              <dt>Tools</dt><dd>Linux, Git, Docker, LaTeX</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Languages</h3>
+            <ul>
+              <li>Spanish, native</li>
+              <li>English, advanced (B2+)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News ------------------------------------------------------------>
+    <section class="section alt" id="news" aria-labelledby="news-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="news-title">News</h2></div>
+        <ul class="news">
+          <li><time datetime="2026-07">Jul 2026</time><p>Presented my wind-turbine inspection research at the <strong>12th European Workshop on Structural Health Monitoring</strong> in Toulouse, France, and joined a technical visit to LAAS-CNRS.</p></li>
+          <li><time datetime="2026-07">Jul 2026</time><p>Awarded the <strong>Fondo Divulga 2026</strong> grant by CEDIA to present research results internationally.</p></li>
+          <li><time datetime="2025-01">Jan 2025</time><p>Joined CEDIA as a Research Technician on the <strong>SOLE-R</strong> project on social learning in robot swarms.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Research -------------------------------------------------------->
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="research-title">Research and projects</h2>
+          <p>From simulated swarms to physical robots and data-driven inspection.</p>
+        </div>
+
+        <article class="project">
+          <figure class="project-media">
+            <img src="images/web/lab-swarm.jpg" alt="Gabriel arranging a group of small wheeled robots on a table in the lab" width="1600" height="900" loading="lazy">
+            <figcaption>Preparing the robot swarm for physical experiments.</figcaption>
+          </figure>
+          <div class="project-body">
+            <p class="project-meta">CEDIA, 2025–2026. Research Technician.</p>
+            <h3>SOLE-R: social learning in robot swarms</h3>
+            <p>Animals learn by watching each other. SOLE-R studies how that kind of social learning can transfer to robot swarms. I implemented distributed algorithms and collective behaviors, and prepared the physical robot platform for real-world experiments in Guayaquil.</p>
+            <ul class="links">
+              <li><a href="https://dgarzonramos.com/supp/MadTorTut2026robot.html" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Supplementary material</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <figure class="project-media">
+            <img src="images/web/ares-setup.jpg" alt="ARES simulation arenas of different shapes with robots and a black aggregation spot" width="1400" height="788" loading="lazy">
+            <figcaption>ARES arenas: five shapes in three sizes, generated automatically.</figcaption>
+          </figure>
+          <div class="project-body">
+            <p class="project-meta">Universidad de Nariño and IRIDIA, 2022–2024. B.Sc. thesis.</p>
+            <h3>ARES: automating swarm robotics experiments</h3>
+            <p>Comparing collective behaviors fairly takes many repeated runs across arenas and swarm sizes. ARES generates the scenarios, runs the experiments and writes the report, so that scalability, flexibility and robustness can be measured with one protocol.</p>
+            <ul class="stats">
+              <li><strong>4</strong><span>missions</span></li>
+              <li><strong>15</strong><span>arena configurations</span></li>
+              <li><strong>3</strong><span>swarm properties measured</span></li>
+            </ul>
+            <p class="tools"><b>Tools:</b> ARGoS3 simulator, foot-bot robot model</p>
+            <ul class="links">
+              <li><a href="ares.html"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Project page</a></li>
+              <li><a href="https://ieeexplore.ieee.org/abstract/document/10837963" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a></li>
+              <li><a href="https://github.com/gmadro04/ARES" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project text-only">
+          <div class="project-body">
+            <p class="project-meta">ESPOL, 2026. Published at EWSHM 2026.</p>
+            <h3>Damage assessment on wind-turbine blades</h3>
+            <p>A classical computer-vision pipeline that detects surface damage on wind-turbine blades from images, using Histogram of Oriented Gradients (HOG) features and Support Vector Machine (SVM) classifiers.</p>
+            <ul class="links">
+              <li><a href="https://doi.org/10.58286/33728" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <div class="more-projects">
+          <h3>Other projects</h3>
+          <ul class="mini-list">
+            <li>
+              <h4>Real-world data acquisition</h4>
+              <p>Field data collection in Guayaquil with a vehicle carrying LiDAR, radar and cameras, synchronized through ROS 2 for perception research.</p>
+            </li>
+            <li>
+              <h4>Swarm simulators for urban mobility</h4>
+              <p>At IRIDIA (Brussels), implemented mobility models in ROS to study decentralized traffic flow with swarm simulation tools.</p>
+            </li>
+            <li>
+              <h4>IoT prototype for electromyography</h4>
+              <p>Design of a connected system to acquire and transmit EMG biomedical signals.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications ---------------------------------------------------->
+    <section class="section alt" id="publications" aria-labelledby="pubs-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="pubs-title">Publications</h2></div>
+        <ol class="pubs" reversed>
+          <li class="pub">
+            <span class="pub-year">2026</span>
+            <div>
+              <span class="pub-kind">Conference paper</span>
+              <p class="pub-title">Surface Damage Assessment of Wind Turbine Blades Using Histogram of Oriented Gradients Features</p>
+              <p class="pub-authors"><b>G. Madroñero</b>, A. Tutivén, C. Tutivén</p>
+              <p class="pub-venue">12th European Workshop on Structural Health Monitoring (EWSHM 2026), Toulouse, France. e-Journal of Nondestructive Testing.</p>
+              <ul class="links"><li><a href="https://doi.org/10.58286/33728" target="_blank" rel="noopener">DOI</a></li></ul>
+            </div>
+          </li>
+          <li class="pub">
+            <span class="pub-year">2026</span>
+            <div>
+              <span class="pub-kind">Conference paper</span>
+              <p class="pub-title">The Limits of Technological Disruption: AI Imaginaries for Parkinson's Care in Low-Resourced Public Health Systems</p>
+              <p class="pub-authors">L. Ramos Pozo, J. Pisco Jordán, <b>G. Madroñero Pachajoa</b>, G. G. Méndez, J. Tibau, M. Wong-Villacrés</p>
+              <p class="pub-venue">ACM SIGCAS/SIGCHI Conference on Computing and Sustainable Societies (COMPASS 2026), New York, USA.</p>
+              <ul class="links"><li><a href="https://doi.org/10.1145/3811242.3827548" target="_blank" rel="noopener">DOI</a></li></ul>
+            </div>
+          </li>
+          <li class="pub">
+            <span class="pub-year">2024</span>
+            <div>
+              <span class="pub-kind">Conference paper</span>
+              <p class="pub-title">Automating the Evaluation of the Scalability, Flexibility, and Robustness of Collective Behaviors for Robot Swarms</p>
+              <p class="pub-authors"><b>G. M. Madroñero Pachajoa</b>, W. Achicanoy, D. Garzón Ramos</p>
+              <p class="pub-venue">IEEE Brazilian Symposium on Robotics (SBR 2024), Goiânia, Brazil.</p>
+              <ul class="links">
+                <li><a href="https://ieeexplore.ieee.org/abstract/document/10837963" target="_blank" rel="noopener">IEEE Xplore</a></li>
+                <li><a href="https://github.com/gmadro04/ARES" target="_blank" rel="noopener">Code</a></li>
+                <li><a href="ares.html">Project page</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="pub">
+            <span class="pub-year">2024</span>
+            <div>
+              <span class="pub-kind">B.Sc. thesis (Spanish)</span>
+              <p class="pub-title">Empirical Evaluation of the Scalability, Flexibility, and Robustness of Typical Collective Behaviors for Robot Swarms</p>
+              <p class="pub-authors"><b>G. M. Madroñero Pachajoa</b></p>
+              <p class="pub-venue">Universidad de Nariño, Pasto, Colombia.</p>
+              <ul class="links"><li><a href="https://www.researchgate.net/publication/383087503_Evaluacion_empirica_de_la_escalabilidad_flexibilidad_y_robustez_de_comportamientos_colectivos_tipicos_para_enjambres_de_robots" target="_blank" rel="noopener">ResearchGate</a></li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Experience & education ----------------------------------------->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="exp-title">Experience and education</h2></div>
+        <div class="cv-grid">
+          <div>
+            <h3>Experience</h3>
+            <ol class="timeline">
+              <li>
+                <p class="tl-date">Jan 2025 – Jan 2026</p>
+                <p class="tl-role">Research Technician</p>
+                <p class="tl-org">CEDIA, Ecuadorian Corporation for the Development of Research and Academia</p>
+                <p class="tl-desc">SOLE-R project: from biological to artificial social learning. Implemented distributed algorithms for robot swarms.</p>
+              </li>
+              <li>
+                <p class="tl-date">Sep 2024 – Jan 2026</p>
+                <p class="tl-role">Associate Researcher and Laboratory Lead</p>
+                <p class="tl-org">Swarm Robotics Laboratory, Universidad de Nariño, Pasto</p>
+                <p class="tl-desc">Led the set-up of the Open and Remote Swarm Robotics Laboratory: hardware acquisition and software integration for multi-robot experiments.</p>
+              </li>
+              <li>
+                <p class="tl-date">Aug – Sep 2022</p>
+                <p class="tl-role">Research Intern</p>
+                <p class="tl-org">IRIDIA, Université libre de Bruxelles, Brussels</p>
+                <p class="tl-desc">Ported swarm simulators toward urban mobility and implemented mobility models in ROS to study decentralized traffic flow, in Prof. Marco Dorigo's laboratory.</p>
+              </li>
+              <li>
+                <p class="tl-date">Feb – Nov 2022</p>
+                <p class="tl-role">Undergraduate Research Assistant</p>
+                <p class="tl-org">Colombian Geological Service, Volcanological Observatory of Pasto</p>
+                <p class="tl-desc">Supported electronic instrumentation and engineering tasks for volcanic monitoring.</p>
+              </li>
+              <li>
+                <p class="tl-date">Jul 2021 – Sep 2024</p>
+                <p class="tl-role">IT Infrastructure and Network Administration Assistant</p>
+                <p class="tl-org">Universidad de Nariño, Pasto</p>
+                <p class="tl-desc">Administered the campus data and Internet network: troubleshooting, hardware maintenance and user support.</p>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <h3>Education</h3>
+            <ol class="timeline">
+              <li class="current">
+                <p class="tl-date">In progress</p>
+                <p class="tl-role">M.Sc. in Computer Science</p>
+                <p class="tl-org">Escuela Superior Politécnica del Litoral (ESPOL), Guayaquil, Ecuador</p>
+              </li>
+              <li>
+                <p class="tl-date">2018 – 2024</p>
+                <p class="tl-role">B.Sc. in Electronic Engineering</p>
+                <p class="tl-org">Universidad de Nariño, Pasto, Colombia</p>
+                <p class="tl-desc">Thesis on the empirical evaluation of collective behaviors for robot swarms. Recipient of the Ser Pilo Paga national scholarship.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Talks, awards, community ---------------------------------------->
+    <section class="section alt" id="talks" aria-labelledby="talks-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="talks-title">Talks and awards</h2></div>
+        <div class="two-col">
+          <div>
+            <h3>Talks</h3>
+            <ul class="plain-list">
+              <li><b>ANTS 2026, International Conference on Swarm Intelligence</b><span>Darmstadt, Germany, 2026</span></li>
+              <li><b>EWSHM 2026, European Workshop on Structural Health Monitoring</b><span>Toulouse, France, July 2026</span></li>
+              <li><b>SBR 2024, Brazilian Symposium on Robotics</b><span>Goiânia, Brazil, 2024</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Awards and scholarships</h3>
+            <ul class="plain-list">
+              <li><b>Fondo Divulga 2026</b><span>CEDIA. Funding to present research results internationally.</span></li>
+              <li><b>Ser Pilo Paga scholarship</b><span>Ministry of Education of Colombia. National merit scholarship for undergraduate studies.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout" id="community" style="margin-top: 3.5rem;">
+          <h3>Community</h3>
+          <p class="project-meta">Universidad de Nariño, 2024–2026</p>
+          <p>I led the creation of the Open and Remote Swarm Robotics Laboratory, a shared facility where students can run multi-robot experiments, including remotely.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact --------------------------------------------------------->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="contact-title">Contact</h2>
+          <p>I am open to PhD positions and R&amp;D roles in robotics, multi-robot systems and applied machine learning.</p>
+        </div>
+        <ul class="contact-list">
+          <li><a href="mailto:gabmadro@espol.edu.ec"><i class="fa-solid fa-envelope icon" aria-hidden="true"></i><span>Email<small>gabmadro@espol.edu.ec</small></span></a></li>
+          <li><a href="https://www.linkedin.com/in/gmadro04/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in icon" aria-hidden="true"></i><span>LinkedIn<small>in/gmadro04</small></span></a></li>
+          <li><a href="https://github.com/gmadro04" target="_blank" rel="noopener"><i class="fa-brands fa-github icon" aria-hidden="true"></i><span>GitHub<small>github.com/gmadro04</small></span></a></li>
+          <li><a href="Docs/CV_GM_ENG.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down icon" aria-hidden="true"></i><span>Curriculum vitae<small>PDF, English</small></span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Gabriel M. Madroñero Pachajoa</span>
+      <span>Last updated December 2026</span>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
 </body>
 </html>
