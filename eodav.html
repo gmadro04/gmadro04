@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EOD-AV: Ecuador Open Dataset for Autonomous Vehicles | Gabriel M. Madroñero</title>
+  <meta name="description" content="EOD-AV is an open multimodal driving dataset recorded in Ecuador with cameras, LiDAR, radar, GNSS and IMU. Data acquisition, curation and a manual anonymization tool.">
+  <link rel="canonical" href="https://gmadro04.github.io/gmadro04/eodav.html">
+  <meta property="og:title" content="EOD-AV: Ecuador Open Dataset for Autonomous Vehicles">
+  <meta property="og:description" content="An open multimodal driving dataset recorded on Ecuadorian roads.">
+  <meta property="og:image" content="https://gmadro04.github.io/gmadro04/images/gallery/eodav/system-demo.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Gabriel M. Madroñero</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Project">
+        <ul>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#system">Recording system</a></li>
+          <li><a href="#anonymization">Anonymization tool</a></li>
+          <li><a class="nav-cv" href="index.html#research">All projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <a class="back" href="index.html#research"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to research</a>
+        <h1>EOD-AV</h1>
+        <p class="lead">Ecuador Open Dataset for Autonomous Vehicles: synchronized camera, LiDAR, radar and GNSS recordings of Ecuadorian roads, open for research.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://huggingface.co/datasets/EOD-AV/EOD-AV" target="_blank" rel="noopener"><i class="fa-solid fa-database" aria-hidden="true"></i> Dataset on Hugging Face</a>
+          <a class="btn btn-ghost" href="https://github.com/gmadro04/Anonimization-EOAV" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Anonymization tool</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overview" aria-labelledby="overview-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="overview-title">Overview</h2></div>
+        <figure class="figure" style="margin-top: 0;">
+          <video controls muted playsinline preload="metadata" poster="images/gallery/eodav/system-demo.jpg" width="1920" height="1080" style="width: 100%; height: auto; border-radius: var(--radius); background: #000; display: block;">
+            <source src="images/gallery/eodav/system-demo.mp4" type="video/mp4">
+          </video>
+          <figcaption>A recorded session played back. Left: LiDAR and radar point clouds. Right: front camera, GPS track and vehicle speed.</figcaption>
+        </figure>
+        <div class="about-grid" style="margin-top: 3rem;">
+          <div class="prose">
+            <p>Few open driving datasets cover Latin American roads. EOD-AV records them: each session is stored in ROS 2 (MCAP) and organized into acquisition segments, with camera videos and automatic object detections for pedestrians, bicycles, cars, motorcycles, buses and trucks.</p>
+            <p>The dataset is meant for 2D detection, multi-camera perception, camera–LiDAR and camera–radar fusion, localization, and privacy-aware dataset preparation. It is released under the CC BY-NC 4.0 license and is still growing.</p>
+            <h3>My role</h3>
+            <ul class="contribution">
+              <li>Data collection in the recording sessions</li>
+              <li>Checks of the acquisition system</li>
+              <li>Data processing and curation</li>
+              <li>Design of the manual anonymization tool</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="font-size: var(--step-0); margin-bottom: 0.6rem;">Sensors in each recording</h3>
+            <dl class="skills">
+              <dt>Cameras</dt><dd>Three cameras, 2048 × 1536 at 12 fps in the example videos</dd>
+              <dt>LiDAR</dt><dd>Hesai point clouds, with IMU and PTP timing</dd>
+              <dt>Radar</dt><dd>ARS430 objects and point clouds</dd>
+              <dt>Positioning</dt><dd>GNSS fix, heading and velocity</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="system" aria-labelledby="system-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="system-title">Recording system</h2>
+          <p>The sensors are mounted on an ESPOL minibus and connected to an acquisition computer inside the vehicle.</p>
+        </div>
+        <div class="figure-pair pair-crop">
+          <figure><a class="lb" data-group="eodav" href="images/gallery/eodav/01.jpg" data-caption="The ESPOL minibus used as the recording vehicle, with sensors mounted on the roof."><img src="images/gallery/eodav/01.jpg" alt="The ESPOL minibus used as the recording vehicle, with sensors mounted on the roof." width="960" height="1280" loading="lazy"></a><figcaption>The ESPOL minibus used as the recording vehicle, with sensors mounted on the roof.</figcaption></figure>
+          <figure><a class="lb" data-group="eodav" href="images/gallery/eodav/02.jpg" data-caption="Acquisition computer and wiring installed inside the vehicle."><img src="images/gallery/eodav/02.jpg" alt="Acquisition computer and wiring installed inside the vehicle." width="1280" height="960" loading="lazy"></a><figcaption>Acquisition computer and wiring installed inside the vehicle.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="anonymization" aria-labelledby="anon-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="anon-title">Manual anonymization review</h2>
+          <p>An automatic pipeline blurs faces and license plates, but it misses some. I designed this desktop application, for Windows and Ubuntu, so reviewers can catch and fix them before a segment is published.</p>
+        </div>
+        <div class="about-grid">
+          <div class="prose">
+            <h3 style="margin-top: 0;">How a segment is reviewed</h3>
+            <ol class="steps">
+              <li>Download one recording segment from Hugging Face: its three videos and their annotation files.</li>
+              <li>Review each camera frame by frame. Reviewers draw boxes on missed faces or plates, interpolate boxes between frames, zoom in on distant faces and jump straight to frames with detected people.</li>
+              <li>Apply the same Gaussian blur as the automatic pipeline. Only the blocks of video that contain new boxes are re-encoded; the rest is copied as is.</li>
+              <li>Verify the result before replacing the file: same codec, resolution, frame rate and frame count, every untouched frame bit-identical to the original, and a clean full decode. The original is kept as a backup.</li>
+              <li>Upload the closed segment to the dataset, directly or as a pull request depending on the reviewer's permissions.</li>
+            </ol>
+            <h3>Built for team work</h3>
+            <p>Every box, decision and render is logged per reviewer, with the frames they actually watched, so several people can curate in parallel and every change can be audited.</p>
+          </div>
+          <div class="tool-card">
+            <p class="project-meta">Stack</p>
+            <p><b>Python</b> with Tkinter for the interface, <b>OpenCV</b> for the viewer and blur, <b>ffmpeg</b> for lossless cutting and re-encoding, and <b>Hugging Face Hub</b> for downloads and uploads.</p>
+            <ul class="links">
+              <li><a href="https://github.com/gmadro04/Anonimization-EOAV" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></li>
+              <li><a href="https://drive.google.com/file/d/1NjjY0uSk0ZbYRlZsvfV6YvT8K3Qkpsha/view?usp=sharing" target="_blank" rel="noopener"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Demo video</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Gabriel M. Madroñero Pachajoa</span>
+      <span><a href="index.html">Back to home</a></span>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

@@ -37,7 +37,8 @@
           <li><a href="#research">Research</a></li>
           <li><a href="#publications">Publications</a></li>
           <li><a href="#experience">Experience</a></li>
-          <li><a href="#talks">Talks &amp; awards</a></li>
+          <li><a href="#talks">Talks</a></li>
+          <li><a href="#community">Community</a></li>
           <li><a href="#contact">Contact</a></li>
           <li><a class="nav-cv" href="Docs/CV_GM_ENG.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
         </ul>
@@ -57,21 +58,13 @@
         <div class="actions">
           <a class="btn btn-primary" href="mailto:gabmadro@espol.edu.ec"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me</a>
           <a class="btn btn-ghost" href="Docs/CV_GM_ENG.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Download CV</a>
+          <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=HODN0WUAAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
           <a class="btn btn-ghost btn-icon" href="https://github.com/gmadro04" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
           <a class="btn btn-ghost btn-icon" href="https://www.linkedin.com/in/gmadro04/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
         </div>
       </div>
-      <p class="hero-hint">Move your cursor here: the swarm aggregates on the dark area, as in the aggregation mission of my thesis.</p>
+      <p class="hero-hint">Point anywhere in this area: the robots gather on the dark spot, as in the aggregation mission of my thesis.</p>
     </section>
-
-    <div class="affiliations">
-      <div class="wrap">
-        <span><strong>ESPOL</strong>, Ecuador</span>
-        <span><strong>CEDIA</strong>, Ecuador</span>
-        <span><strong>Universidad de Nariño</strong>, Colombia</span>
-        <span><strong>IRIDIA</strong>, Université libre de Bruxelles</span>
-      </div>
-    </div>
 
     <!-- About ----------------------------------------------------------->
     <section class="section" id="about" aria-labelledby="about-title">
@@ -79,8 +72,8 @@
         <div class="section-head"><h2 id="about-title">About</h2></div>
         <div class="about-grid">
           <div class="about-text">
-            <p>I am an Electronic Engineer from Universidad de Nariño (Colombia) working at the intersection of swarm robotics, distributed systems and the Internet of Things. My research asks how simple, local rules produce reliable collective behavior, and how to measure it: how well a swarm scales, adapts and tolerates failures.</p>
-            <p>I have worked on both sides of that question. I built ARES, a tool that automates the evaluation of collective behaviors in simulation, and I have prepared physical robot swarms for real-world experiments. I am now pursuing an M.Sc. in Computer Science at ESPOL, where I also apply machine learning and computer vision beyond robotics, from wind-turbine inspection to healthcare.</p>
+            <p>Electronic Engineer and researcher specializing in robotics, swarm robotics, multi-robot systems and computer vision. Proven experience in mechatronic development, integrating hardware, software and visual feature-extraction algorithms for structural monitoring and autonomous systems. Driven to solve complex technological challenges through multi-fidelity simulation and the deployment of control software in real-world applications.</p>
+            <p>That path from simulation to the real world runs through my work. ARES automates how robot swarms are evaluated in simulation. QUPA, the low-cost robot behind our social-learning experiments, took those experiments onto a physical swarm; I designed its electronics, calibrated its sensors, built its vision system and programmed its control in ROS 2. On the structural side, I use HOG features and machine learning to detect surface damage on wind-turbine blades. Today I am finishing EOD-AV, an open multimodal driving dataset of Ecuadorian roads, while pursuing an M.Sc. in Computer Science at ESPOL.</p>
           </div>
           <figure class="about-photo">
             <img src="images/web/portrait.jpg" alt="Portrait of Gabriel M. Madroñero" width="800" height="960" loading="lazy">
@@ -92,10 +85,11 @@
             <h3>Research interests</h3>
             <ul>
               <li>Swarm robotics and collective behavior</li>
-              <li>Social learning in multi-robot systems</li>
-              <li>Decentralized and bio-inspired control</li>
-              <li>Robot perception with ROS 2</li>
-              <li>Machine learning for structural health monitoring</li>
+              <li>Robotics</li>
+              <li>Multi-robot systems</li>
+              <li>Machine learning and AI</li>
+              <li>Computer vision</li>
+              <li>Signal processing</li>
             </ul>
           </div>
           <div>
@@ -123,8 +117,10 @@
       <div class="wrap">
         <div class="section-head"><h2 id="news-title">News</h2></div>
         <ul class="news">
-          <li><time datetime="2026-07">Jul 2026</time><p>Presented my wind-turbine inspection research at the <strong>12th European Workshop on Structural Health Monitoring</strong> in Toulouse, France, and joined a technical visit to LAAS-CNRS.</p></li>
+          <li><time datetime="2026-11">Nov 2026</time><p>Our paper <strong>"Learn alone or learn together? A minimal model of social learning in robot swarms"</strong> was presented at ROBOT 2026, the Ninth Iberian Robotics Conference, in Barcelona, Spain.</p></li>
+                    <li><time datetime="2026-07">Jul 2026</time><p>Presented my wind-turbine inspection research at the <strong>12th European Workshop on Structural Health Monitoring</strong> in Toulouse, France, and joined a technical visit to LAAS-CNRS.</p></li>
           <li><time datetime="2026-07">Jul 2026</time><p>Awarded the <strong>Fondo Divulga 2026</strong> grant by CEDIA to present research results internationally.</p></li>
+          <li><time datetime="2026-06">Jun 2026</time><p>Presented <strong>"The QUPA Tropas"</strong>, a poster and live demo of the QUPA robot, at ANTS 2026 in Darmstadt, Germany.</p></li>
           <li><time datetime="2025-01">Jan 2025</time><p>Joined CEDIA as a Research Technician on the <strong>SOLE-R</strong> project on social learning in robot swarms.</p></li>
         </ul>
       </div>
@@ -135,20 +131,45 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="research-title">Research and projects</h2>
-          <p>From simulated swarms to physical robots and data-driven inspection.</p>
+          <p>From simulated swarms to physical robots, open driving data and data-driven inspection.</p>
         </div>
 
         <article class="project">
           <figure class="project-media">
-            <img src="images/web/lab-swarm.jpg" alt="Gabriel arranging a group of small wheeled robots on a table in the lab" width="1600" height="900" loading="lazy">
-            <figcaption>Preparing the robot swarm for physical experiments.</figcaption>
+            <img src="images/web/soler-qupa.jpg" alt="Two QUPA robots with glowing RGB domes on a table, next to a tablet showing the simulation" width="1280" height="800" loading="lazy">
+            <figcaption>QUPA, the low-cost robot we built for SOLE-R.</figcaption>
           </figure>
           <div class="project-body">
-            <p class="project-meta">CEDIA, 2025–2026. Research Technician.</p>
+            <p class="project-meta">CEDIA, 2025–2026. Paper at ROBOT 2026, November 2026.</p>
             <h3>SOLE-R: social learning in robot swarms</h3>
-            <p>Animals learn by watching each other. SOLE-R studies how that kind of social learning can transfer to robot swarms. I implemented distributed algorithms and collective behaviors, and prepared the physical robot platform for real-world experiments in Guayaquil.</p>
+            <p>Animals get better at a task by watching each other. SOLE-R tests whether robots can too, with a minimal model of individual and social learning. In simulation and on eight physical QUPA robots, social learning outperformed individual learning.</p>
+            <p class="tools"><b>My work:</b> electronic design of the robot, sensor calibration, vision system and robot control in ROS 2.</p>
             <ul class="links">
-              <li><a href="https://dgarzonramos.com/supp/MadTorTut2026robot.html" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Supplementary material</a></li>
+              <li><a href="soler.html"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Project page</a></li>
+              <li><a href="https://criu-research.ie/publications/MadTorTut-etal2026robot/MadTorTut-etal2026robot.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a></li>
+              <li><a href="https://github.com/coral-espol/qupa" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></li>
+              <li><a href="https://youtu.be/JHJK3gz5tdw" target="_blank" rel="noopener"><i class="fa-brands fa-youtube" aria-hidden="true"></i> Swarm video</a></li>
+              <li><a href="soler.html#qupa"><i class="fa-solid fa-camera" aria-hidden="true"></i> Robot photos and vision video</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <figure class="project-media">
+            <video controls muted playsinline preload="none" poster="images/gallery/eodav/system-demo.jpg" width="1920" height="1080" aria-label="EOD-AV recording played back: LiDAR and radar point clouds, front camera, GPS track and speed">
+              <source src="images/gallery/eodav/system-demo.mp4" type="video/mp4">
+            </video>
+            <figcaption>A recorded session played back: LiDAR and radar, front camera, GPS and speed, all synchronized.</figcaption>
+          </figure>
+          <div class="project-body">
+            <p class="project-meta">2026, final stage. Data acquisition and curation.</p>
+            <h3>EOD-AV: Ecuador Open Dataset for Autonomous Vehicles</h3>
+            <p>An open, multimodal dataset of Ecuadorian roads for autonomous-driving research, recorded in ROS 2 with three cameras, LiDAR, radar, GNSS and IMU. I collected data in the recording sessions, checked the acquisition system and curated the recordings, and I designed the manual anonymization tool used to blur faces and license plates.</p>
+            <p class="tools"><b>Tools:</b> ROS 2, Python, OpenCV, ffmpeg, Hugging Face Hub</p>
+            <ul class="links">
+              <li><a href="eodav.html"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Project page</a></li>
+              <li><a href="https://huggingface.co/datasets/EOD-AV/EOD-AV" target="_blank" rel="noopener"><i class="fa-solid fa-database" aria-hidden="true"></i> Dataset</a></li>
+              <li><a href="https://github.com/gmadro04/Anonimization-EOAV" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Anonymization tool</a></li>
             </ul>
           </div>
         </article>
@@ -159,7 +180,7 @@
             <figcaption>ARES arenas: five shapes in three sizes, generated automatically.</figcaption>
           </figure>
           <div class="project-body">
-            <p class="project-meta">Universidad de Nariño and IRIDIA, 2022–2024. B.Sc. thesis.</p>
+            <p class="project-meta">Universidad de Nariño and IRIDIA, 2022–2024. B.Sc. thesis, paper at SBR 2024.</p>
             <h3>ARES: automating swarm robotics experiments</h3>
             <p>Comparing collective behaviors fairly takes many repeated runs across arenas and swarm sizes. ARES generates the scenarios, runs the experiments and writes the report, so that scalability, flexibility and robustness can be measured with one protocol.</p>
             <ul class="stats">
@@ -176,11 +197,16 @@
           </div>
         </article>
 
-        <article class="project text-only">
+        <article class="project">
+          <figure class="project-media">
+            <img src="images/web/windturbine-workflow.jpg" alt="Workflow of the structural inspection method: image acquisition, preprocessing and HOG feature extraction, and SVM classification of blade damage" width="1175" height="657" loading="lazy" style="object-fit: contain; background: #fff; border: 1px solid var(--line);">
+            <figcaption>From blade images to a damage classification.</figcaption>
+          </figure>
           <div class="project-body">
-            <p class="project-meta">ESPOL, 2026. Published at EWSHM 2026.</p>
+            <p class="project-meta">ESPOL, 2026. Paper at EWSHM 2026.</p>
             <h3>Damage assessment on wind-turbine blades</h3>
-            <p>A classical computer-vision pipeline that detects surface damage on wind-turbine blades from images, using Histogram of Oriented Gradients (HOG) features and Support Vector Machine (SVM) classifiers.</p>
+            <p>A computer-vision pipeline that detects surface damage on wind-turbine blades from images, using Histogram of Oriented Gradients (HOG) features and Support Vector Machine (SVM) classifiers.</p>
+            <p class="tools"><b>Tools:</b> Python, machine learning and computer vision libraries</p>
             <ul class="links">
               <li><a href="https://doi.org/10.58286/33728" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a></li>
             </ul>
@@ -190,10 +216,6 @@
         <div class="more-projects">
           <h3>Other projects</h3>
           <ul class="mini-list">
-            <li>
-              <h4>Real-world data acquisition</h4>
-              <p>Field data collection in Guayaquil with a vehicle carrying LiDAR, radar and cameras, synchronized through ROS 2 for perception research.</p>
-            </li>
             <li>
               <h4>Swarm simulators for urban mobility</h4>
               <p>At IRIDIA (Brussels), implemented mobility models in ROS to study decentralized traffic flow with swarm simulation tools.</p>
@@ -212,6 +234,22 @@
       <div class="wrap">
         <div class="section-head"><h2 id="pubs-title">Publications</h2></div>
         <ol class="pubs" reversed>
+          <li class="pub">
+            <span class="pub-year">2026</span>
+            <div>
+              <span class="pub-kind">Conference paper</span>
+              <p class="pub-title">Learn Alone or Learn Together? A Minimal Model of Social Learning in Robot Swarms</p>
+              <p class="pub-authors"><b>G. Madroñero Pachajoa*</b>, D. Torres Torres*, A. Tutivén Gálvez, J. Santos Terán, C. Samaniego Torres, P. S. Padrón Martínez, B. Puruncajas, C. Tutivén Gálvez, C. Saldarriaga, D. Garzón Ramos</p>
+              <p class="pub-venue">ROBOT 2026: Ninth Iberian Robotics Conference, Barcelona, Spain, November 2026. In press.</p>
+              <p class="pub-note">*Co-first authors.</p>
+              <ul class="links">
+                <li><a href="https://criu-research.ie/publications/MadTorTut-etal2026robot/MadTorTut-etal2026robot.pdf" target="_blank" rel="noopener">PDF</a></li>
+                <li><a href="https://criu-research.ie/publications/MadTorTut-etal2026robot/" target="_blank" rel="noopener">Supplementary</a></li>
+                <li><a href="https://github.com/coral-espol/qupa" target="_blank" rel="noopener">Code</a></li>
+                <li><a href="soler.html">Project page</a></li>
+              </ul>
+            </div>
+          </li>
           <li class="pub">
             <span class="pub-year">2026</span>
             <div>
@@ -268,11 +306,17 @@
           <div>
             <h3>Experience</h3>
             <ol class="timeline">
+              <li class="current">
+                <p class="tl-date">2026 – present</p>
+                <p class="tl-role">Data Acquisition and Curation</p>
+                <p class="tl-org">EOD-AV, Ecuador Open Dataset for Autonomous Vehicles</p>
+                <p class="tl-desc">Recording sessions, acquisition checks, data processing and curation. Designed the manual anonymization review tool used to curate the dataset.</p>
+              </li>
               <li>
                 <p class="tl-date">Jan 2025 – Jan 2026</p>
                 <p class="tl-role">Research Technician</p>
                 <p class="tl-org">CEDIA, Ecuadorian Corporation for the Development of Research and Academia</p>
-                <p class="tl-desc">SOLE-R project: from biological to artificial social learning. Implemented distributed algorithms for robot swarms.</p>
+                <p class="tl-desc">SOLE-R project: from biological to artificial social learning. Built the QUPA robot (electronics, sensors, vision, ROS 2 control) and supported the physical swarm experiments.</p>
               </li>
               <li>
                 <p class="tl-date">Sep 2024 – Jan 2026</p>
@@ -315,6 +359,10 @@
                 <p class="tl-desc">Thesis on the empirical evaluation of collective behaviors for robot swarms. Recipient of the Ser Pilo Paga national scholarship.</p>
               </li>
             </ol>
+            <figure class="side-photo">
+              <img src="images/web/iridia-lab.jpg" alt="Gabriel arranging a group of small wheeled robots on a table in the lab" width="900" height="675" loading="lazy">
+              <figcaption>Preparing a robot swarm at IRIDIA, Université libre de Bruxelles, during my 2022 research internship.</figcaption>
+            </figure>
           </div>
         </div>
       </div>
@@ -324,29 +372,72 @@
     <section class="section alt" id="talks" aria-labelledby="talks-title">
       <div class="wrap">
         <div class="section-head"><h2 id="talks-title">Talks and awards</h2></div>
-        <div class="two-col">
-          <div>
-            <h3>Talks</h3>
-            <ul class="plain-list">
-              <li><b>ANTS 2026, International Conference on Swarm Intelligence</b><span>Darmstadt, Germany, 2026</span></li>
-              <li><b>EWSHM 2026, European Workshop on Structural Health Monitoring</b><span>Toulouse, France, July 2026</span></li>
-              <li><b>SBR 2024, Brazilian Symposium on Robotics</b><span>Goiânia, Brazil, 2024</span></li>
-            </ul>
-          </div>
-          <div>
-            <h3>Awards and scholarships</h3>
-            <ul class="plain-list">
-              <li><b>Fondo Divulga 2026</b><span>CEDIA. Funding to present research results internationally.</span></li>
-              <li><b>Ser Pilo Paga scholarship</b><span>Ministry of Education of Colombia. National merit scholarship for undergraduate studies.</span></li>
-            </ul>
-          </div>
-        </div>
+        <ul class="talks">
+          <li class="talk">
+            <a class="lb" data-group="ants2026" href="images/gallery/ants2026/01.jpg" data-caption="With &quot;The QUPA Tropas&quot; poster at ANTS 2026."><img src="images/gallery/ants2026/01.jpg" alt="With &quot;The QUPA Tropas&quot; poster at ANTS 2026." width="1200" height="1600" loading="lazy"><span class="album-count"><i class="fa-regular fa-images" aria-hidden="true"></i> 8 photos</span></a>
+            <div hidden><a class="lb" data-group="ants2026" href="images/gallery/ants2026/02.jpg" data-caption="Live demo of QUPA during the poster session." hidden><img src="images/gallery/ants2026/02-thumb.jpg" alt="Live demo of QUPA during the poster session." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/03.jpg" data-caption="Showing a QUPA robot up close." hidden><img src="images/gallery/ants2026/03-thumb.jpg" alt="Showing a QUPA robot up close." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/04.jpg" data-caption="Explaining the social-learning experiments." hidden><img src="images/gallery/ants2026/04-thumb.jpg" alt="Explaining the social-learning experiments." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/05.jpg" data-caption="Visitors at the QUPA demo." hidden><img src="images/gallery/ants2026/05-thumb.jpg" alt="Visitors at the QUPA demo." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/06.jpg" data-caption="The poster and two QUPA robots ready for the session." hidden><img src="images/gallery/ants2026/06-thumb.jpg" alt="The poster and two QUPA robots ready for the session." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/07.jpg" data-caption="With the QUPA demo set up before the poster session." hidden><img src="images/gallery/ants2026/07-thumb.jpg" alt="With the QUPA demo set up before the poster session." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/08.jpg" data-caption="Conference badge, Escuela Superior Politécnica del Litoral." hidden><img src="images/gallery/ants2026/08-thumb.jpg" alt="Conference badge, Escuela Superior Politécnica del Litoral." width="480" height="360" loading="lazy"></a></div>
+            <div class="talk-body">
+              <p class="talk-where">ANTS 2026, Darmstadt, Germany, June 2026</p>
+              <p class="talk-title">The QUPA Tropas</p>
+              <p class="talk-desc">Poster and live demo of QUPA, our low-cost robot for social learning in swarms, at the International Conference on Swarm Intelligence.</p>
+            </div>
+          </li>
+          <li class="talk">
+            <a class="lb" data-group="ewshm2026" href="images/gallery/ewshm2026/01.jpg" data-caption="Presenting at EWSHM 2026 in Toulouse."><img src="images/gallery/ewshm2026/01.jpg" alt="Presenting at EWSHM 2026 in Toulouse." width="1600" height="1200" loading="lazy"><span class="album-count"><i class="fa-regular fa-images" aria-hidden="true"></i> 3 photos</span></a>
+            <div hidden><a class="lb" data-group="ewshm2026" href="images/gallery/ewshm2026/02.jpg" data-caption="At the 12th European Workshop on Structural Health Monitoring." hidden><img src="images/gallery/ewshm2026/02-thumb.jpg" alt="At the 12th European Workshop on Structural Health Monitoring." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ewshm2026" href="images/gallery/ewshm2026/03.jpg" data-caption="Workflow of the inspection method." hidden><img src="images/gallery/ewshm2026/03-thumb.jpg" alt="Workflow of the inspection method." width="480" height="360" loading="lazy"></a></div>
+            <div class="talk-body">
+              <p class="talk-where">EWSHM 2026, Toulouse, France, July 2026</p>
+              <p class="talk-title">Surface damage assessment of wind-turbine blades</p>
+              <p class="talk-desc">Oral presentation at the European Workshop on Structural Health Monitoring, followed by a technical visit to LAAS-CNRS.</p>
+            </div>
+          </li>
+          <li class="talk">
+            <a class="lb" data-group="sbr2024" href="images/gallery/sbr2024/01.jpg" data-caption="Presenting ARES at SBR 2024."><img src="images/gallery/sbr2024/01.jpg" alt="Presenting ARES at SBR 2024." width="960" height="1280" loading="lazy"><span class="album-count"><i class="fa-regular fa-images" aria-hidden="true"></i> 4 photos</span></a>
+            <div hidden><a class="lb" data-group="sbr2024" href="images/gallery/sbr2024/02.jpg" data-caption="Opening slide of the talk." hidden><img src="images/gallery/sbr2024/02-thumb.jpg" alt="Opening slide of the talk." width="480" height="360" loading="lazy"></a><a class="lb" data-group="sbr2024" href="images/gallery/sbr2024/03.jpg" data-caption="At Robótica 2024 in Goiânia, Brazil." hidden><img src="images/gallery/sbr2024/03-thumb.jpg" alt="At Robótica 2024 in Goiânia, Brazil." width="480" height="360" loading="lazy"></a><a class="lb" data-group="sbr2024" href="images/gallery/sbr2024/04.jpg" data-caption="Robótica 2024, the robotics event that hosts SBR." hidden><img src="images/gallery/sbr2024/04-thumb.jpg" alt="Robótica 2024, the robotics event that hosts SBR." width="480" height="360" loading="lazy"></a></div>
+            <div class="talk-body">
+              <p class="talk-where">SBR 2024, Goiânia, Brazil, 2024</p>
+              <p class="talk-title">Automating the evaluation of collective behaviors</p>
+              <p class="talk-desc">Presentation of ARES at the Brazilian Symposium on Robotics, part of Robótica 2024.</p>
+            </div>
+          </li>
+        </ul>
 
-        <div class="callout" id="community" style="margin-top: 3.5rem;">
-          <h3>Community</h3>
-          <p class="project-meta">Universidad de Nariño, 2024–2026</p>
-          <p>I led the creation of the Open and Remote Swarm Robotics Laboratory, a shared facility where students can run multi-robot experiments, including remotely.</p>
+        <div class="awards">
+          <h3>Awards and scholarships</h3>
+          <ul class="plain-list">
+            <li><b>Fondo Divulga 2026</b><span>CEDIA. Funding to present research results internationally.</span></li>
+            <li><b>Ser Pilo Paga scholarship</b><span>Ministry of Education of Colombia. National merit scholarship for undergraduate studies.</span></li>
+          </ul>
         </div>
+      </div>
+    </section>
+
+    <!-- Community -------------------------------------------------------->
+    <section class="section" id="community" aria-labelledby="community-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="community-title">Community</h2></div>
+
+        <article class="community-item">
+          <div>
+            <p class="project-meta">Universidad de Nariño</p>
+            <h3>IEEE Student Branch, Universidad de Nariño</h3>
+            <p>As a member of the IEEE student branch, I helped organize technical events for students, including the Universidad de Nariño Robotics Tournament, where teams compete with their own robots in categories such as robot sumo.</p>
+          </div>
+          <div class="photo-grid">
+            <figure class="wide"><a class="lb" data-group="ieee" href="images/gallery/ieee/01.jpg" data-caption="Participants and organizers at the robotics tournament."><img src="images/gallery/ieee/01.jpg" alt="Participants and organizers at the robotics tournament." width="1206" height="677" loading="lazy"><span class="album-count"><i class="fa-regular fa-images" aria-hidden="true"></i> 5 photos</span></a></figure>
+            <figure><a class="lb" data-group="ieee" href="images/gallery/ieee/02.jpg" data-caption="Speaking at an IEEE UdeNar event."><img src="images/gallery/ieee/02-thumb.jpg" alt="Speaking at an IEEE UdeNar event." width="480" height="360" loading="lazy"></a></figure>
+            <figure><a class="lb" data-group="ieee" href="images/gallery/ieee/04.jpg" data-caption="A competitor in the robot sumo category."><img src="images/gallery/ieee/04-thumb.jpg" alt="A competitor in the robot sumo category." width="480" height="360" loading="lazy"></a></figure>
+            <div hidden><a class="lb" data-group="ieee" href="images/gallery/ieee/03.jpg" data-caption="IEEE UdeNar members at an event, with competition robots." hidden><img src="images/gallery/ieee/03-thumb.jpg" alt="IEEE UdeNar members at an event, with competition robots." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ieee" href="images/gallery/ieee/05.jpg" data-caption="Robot sumo arena." hidden><img src="images/gallery/ieee/05-thumb.jpg" alt="Robot sumo arena." width="480" height="360" loading="lazy"></a></div>
+          </div>
+        </article>
+
+        <article class="community-item text-only">
+          <div>
+            <p class="project-meta">Universidad de Nariño, 2024–2026</p>
+            <h3>Open and Remote Swarm Robotics Laboratory</h3>
+            <p>I led the creation of a shared laboratory where students can run multi-robot experiments, including remotely, coordinating hardware acquisition and software integration.</p>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -360,6 +451,7 @@
         <ul class="contact-list">
           <li><a href="mailto:gabmadro@espol.edu.ec"><i class="fa-solid fa-envelope icon" aria-hidden="true"></i><span>Email<small>gabmadro@espol.edu.ec</small></span></a></li>
           <li><a href="https://www.linkedin.com/in/gmadro04/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in icon" aria-hidden="true"></i><span>LinkedIn<small>in/gmadro04</small></span></a></li>
+          <li><a href="https://scholar.google.com/citations?user=HODN0WUAAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap icon" aria-hidden="true"></i><span>Google Scholar<small>Publications and citations</small></span></a></li>
           <li><a href="https://github.com/gmadro04" target="_blank" rel="noopener"><i class="fa-brands fa-github icon" aria-hidden="true"></i><span>GitHub<small>github.com/gmadro04</small></span></a></li>
           <li><a href="Docs/CV_GM_ENG.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down icon" aria-hidden="true"></i><span>Curriculum vitae<small>PDF, English</small></span></a></li>
         </ul>

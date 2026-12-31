@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLE-R and QUPA: Social Learning in Robot Swarms | Gabriel M. Madroñero</title>
+  <meta name="description" content="SOLE-R studies social learning in robot swarms with a minimal model, tested in simulation and on QUPA, a new low-cost robot. Paper at ROBOT 2026.">
+  <link rel="canonical" href="https://gmadro04.github.io/gmadro04/soler.html">
+  <meta property="og:title" content="SOLE-R and QUPA: Social Learning in Robot Swarms">
+  <meta property="og:description" content="A minimal model of social learning in robot swarms, tested on the low-cost QUPA robot.">
+  <meta property="og:image" content="https://gmadro04.github.io/gmadro04/images/web/soler-qupa.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Gabriel M. Madroñero</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Project">
+        <ul>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#qupa">QUPA robot</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#resources">Code and data</a></li>
+          <li><a class="nav-cv" href="index.html#research">All projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <a class="back" href="index.html#research"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to research</a>
+        <h1>Learn alone or learn together?</h1>
+        <p class="lead">A minimal model of social learning in robot swarms, tested in simulation and on QUPA, a new low-cost robot we built for the SOLE-R project.</p>
+        <p class="role" style="color: var(--sky); margin-top: 0.75rem;">ROBOT 2026, Ninth Iberian Robotics Conference, Barcelona, Spain, November 2026. In press.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://criu-research.ie/publications/MadTorTut-etal2026robot/MadTorTut-etal2026robot.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper (PDF)</a>
+          <a class="btn btn-ghost" href="https://criu-research.ie/publications/MadTorTut-etal2026robot/" target="_blank" rel="noopener"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Supplementary material</a>
+          <a class="btn btn-ghost" href="https://github.com/coral-espol/qupa" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> QUPA code</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="section" id="overview" aria-labelledby="overview-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="overview-title">Overview</h2></div>
+        <div class="about-grid">
+          <div class="prose">
+            <p>Many animals get better at a task by watching others do it. SOLE-R asks when that kind of social learning actually helps a robot swarm. We use a deliberately simple model with two ways of learning: in <strong>individual learning</strong>, a robot gets faster at a task the more it performs it; in <strong>social learning</strong>, it also improves by observing nearby robots doing the same task.</p>
+            <p>We tested both with a swarm of eight robots, first in simulation and then on physical QUPA robots, using an experimental protocol adapted from the literature. Social learning outperformed individual learning in both settings. Minimal models like this one help identify when social learning pays off, before investing in more complex methods or more capable robots.</p>
+            <h3>My contribution</h3>
+            <p>Co-first author with David Torres Torres. I worked on the QUPA robot and the physical experiments:</p>
+            <ul class="contribution">
+              <li>Electronic circuit design for the robot</li>
+              <li>Sensor calibration</li>
+              <li>Vision system implementation</li>
+              <li>Robot control programming in ROS 2</li>
+            </ul>
+          </div>
+          <figure class="about-photo">
+            <img src="images/soler/ants-qupa.jpg" alt="Gabriel holding a QUPA robot in front of the project poster at ANTS 2026" width="900" height="1100" loading="lazy">
+            <figcaption>Presenting QUPA at ANTS 2026 in Darmstadt, June 2026.</figcaption>
+          </figure>
+        </div>
+        <div class="credits" style="margin-top: 2.5rem;">
+          <h3>Authors</h3>
+          <p>Gabriel Madroñero Pachajoa*, David Torres Torres*, Andrés Tutivén Gálvez, José Santos Terán, Carlos Samaniego Torres, Pablo Sebastián Padrón Martínez, Bryan Puruncajas, Christian Tutivén Gálvez, Carlos Saldarriaga, David Garzón Ramos. <br>*Co-first authors.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUPA -->
+    <section class="section alt" id="qupa" aria-labelledby="qupa-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="qupa-title">The QUPA robot</h2>
+          <p>A low-cost robot designed so that research groups can move from simulated to physical swarms without expensive commercial platforms.</p>
+        </div>
+        <div class="gallery">
+          <figure><a class="lb" data-group="qupa" href="images/soler/qupa-robots.jpg" data-caption="Two assembled QUPA robots with RGB lights, on colored floor patches"><img src="images/soler/qupa-robots.jpg" alt="Two assembled QUPA robots with RGB lights, on colored floor patches" width="900" height="1100" loading="lazy"></a><figcaption>Two assembled QUPA robots.</figcaption></figure>
+          <figure><a class="lb" data-group="qupa" href="images/soler/qupa-inside.jpg" data-caption="Inside a QUPA robot: the main electronics board in the base, with the dome removed"><img src="images/soler/qupa-inside.jpg" alt="Inside a QUPA robot: the main electronics board in the base, with the dome removed" width="900" height="1100" loading="lazy"></a><figcaption>Electronics inside the base.</figcaption></figure>
+          <figure><a class="lb" data-group="qupa" href="images/soler/qupa-pcb.jpg" data-caption="QUPA circuit board with wired connectors on a lab bench"><img src="images/soler/qupa-pcb.jpg" alt="QUPA circuit board with wired connectors on a lab bench" width="900" height="1100" loading="lazy"></a><figcaption>Circuit board during testing.</figcaption></figure>
+          <figure><a class="lb" data-group="qupa" href="images/soler/qupa-calibration.jpg" data-caption="Calibrating the QUPA camera with a checkerboard pattern"><img src="images/soler/qupa-calibration.jpg" alt="Calibrating the QUPA camera with a checkerboard pattern" width="900" height="1100" loading="lazy"></a><figcaption>Camera calibration with a checkerboard.</figcaption></figure>
+        </div>
+
+        <div class="media-pair">
+          <figure>
+            <video controls muted loop playsinline preload="none" poster="images/soler/qupa-omnivision.jpg" width="1024" height="576">
+              <source src="images/soler/qupa-omnivision.mp4" type="video/mp4">
+            </video>
+            <figcaption>Omnidirectional vision: what a QUPA robot sees through its mirror-based camera.</figcaption>
+          </figure>
+          <figure>
+            <a class="lb" data-group="qupa" href="images/soler/arena-real.jpg" data-caption="The physical arena seen from above, with robots and task locations."><img src="images/soler/arena-real.jpg" alt="Top view of the physical arena with QUPA robots and colored task markers" width="800" height="600" loading="lazy" style="background: var(--paper);"></a>
+            <figcaption>The physical arena seen from above, with robots and task locations.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Videos -->
+    <section class="section" id="videos" aria-labelledby="videos-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="videos-title">Videos</h2></div>
+        <div class="video-grid">
+          <figure>
+            <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/rQ98vR9XEnw" title="QUPA robot overview" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            <figcaption>The QUPA robot.</figcaption>
+          </figure>
+          <figure>
+            <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/qiIDkTAPbD4" title="Simulation with the selective strategy" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            <figcaption>Simulation with the selective strategy.</figcaption>
+          </figure>
+          <figure>
+            <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/JHJK3gz5tdw" title="Trial with the physical QUPA swarm" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            <figcaption>Trial with the physical QUPA swarm.</figcaption>
+          </figure>
+        </div>
+        <p style="margin-top: 1.5rem;"><a href="https://drive.google.com/drive/folders/13HEHzqWtlCM6Uso5-SWWmgWbXNORZUPJ?usp=drive_link" target="_blank" rel="noopener">All experiment videos (Google Drive)</a></p>
+      </div>
+    </section>
+
+    <!-- Resources -->
+    <section class="section alt" id="resources" aria-labelledby="resources-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="resources-title">Code and data</h2>
+          <p>Everything needed to reproduce the experiments, in simulation and with real robots.</p>
+        </div>
+        <ul class="repo-list">
+          <li><a href="https://github.com/coral-espol/qupa_v2" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i><span><b>qupa_v2</b><span>QUPA model for the ARGoS simulator</span></span></a></li>
+          <li><a href="https://github.com/coral-espol/soler_experiment" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i><span><b>soler_experiment</b><span>Simulation set-up and data</span></span></a></li>
+          <li><a href="https://github.com/coral-espol/qupa" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i><span><b>qupa</b><span>ROS 2 configuration and drivers for the real robot</span></span></a></li>
+          <li><a href="https://github.com/coral-espol/soler_real_experiment" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i><span><b>soler_real_experiment</b><span>Control code for the physical experiments</span></span></a></li>
+          <li><a href="https://github.com/coral-espol/soler-results" target="_blank" rel="noopener"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span><b>soler-results</b><span>Experimental results</span></span></a></li>
+        </ul>
+
+        <h3 style="margin-top: 3rem;">The team and the robot in public</h3>
+        <p class="watch-note" style="margin-top: 0.4rem;">Project funded by CEDIA. Click a photo to enlarge it.</p>
+        <div class="album"><a class="lb" data-group="soler" href="images/soler/team.jpg" data-caption="The SOLE-R team with four QUPA robots."><img src="images/soler/team.jpg" alt="The SOLE-R team with four QUPA robots." width="480" height="360" loading="lazy"></a><a class="lb" data-group="soler" href="images/gallery/soler/01.jpg" data-caption="The team holding QUPA robots."><img src="images/gallery/soler/01-thumb.jpg" alt="The team holding QUPA robots." width="480" height="360" loading="lazy"></a></div>
+        <div class="album" style="margin-top: 0.75rem;"><a class="lb" data-group="ants2026" href="images/gallery/ants2026/01.jpg" data-caption="With &quot;The QUPA Tropas&quot; poster at ANTS 2026."><img src="images/gallery/ants2026/01-thumb.jpg" alt="With &quot;The QUPA Tropas&quot; poster at ANTS 2026." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/02.jpg" data-caption="Live demo of QUPA during the poster session."><img src="images/gallery/ants2026/02-thumb.jpg" alt="Live demo of QUPA during the poster session." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/03.jpg" data-caption="Showing a QUPA robot up close."><img src="images/gallery/ants2026/03-thumb.jpg" alt="Showing a QUPA robot up close." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/04.jpg" data-caption="Explaining the social-learning experiments."><img src="images/gallery/ants2026/04-thumb.jpg" alt="Explaining the social-learning experiments." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/05.jpg" data-caption="Visitors at the QUPA demo."><img src="images/gallery/ants2026/05-thumb.jpg" alt="Visitors at the QUPA demo." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/06.jpg" data-caption="The poster and two QUPA robots ready for the session."><img src="images/gallery/ants2026/06-thumb.jpg" alt="The poster and two QUPA robots ready for the session." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/07.jpg" data-caption="With the QUPA demo set up before the poster session."><img src="images/gallery/ants2026/07-thumb.jpg" alt="With the QUPA demo set up before the poster session." width="480" height="360" loading="lazy"></a><a class="lb" data-group="ants2026" href="images/gallery/ants2026/08.jpg" data-caption="Conference badge, Escuela Superior Politécnica del Litoral."><img src="images/gallery/ants2026/08-thumb.jpg" alt="Conference badge, Escuela Superior Politécnica del Litoral." width="480" height="360" loading="lazy"></a></div>
+        <p class="watch-note" style="margin-top: 0.5rem;">Bottom row: presenting QUPA at ANTS 2026, Darmstadt, June 2026.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Gabriel M. Madroñero Pachajoa</span>
+      <span><a href="index.html">Back to home</a></span>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>
